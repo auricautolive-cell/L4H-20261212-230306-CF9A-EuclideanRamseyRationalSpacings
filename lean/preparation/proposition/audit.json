@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Either interval may have zero width. For denominator one the only k is zero, and exact endpoint contact is allowed.",
+      "clause": "source-claim",
+      "conclusion": "A compatible representative exists exactly when the ceiling does not exceed the floor. Weighted total width at least T implies existence.",
+      "definitions": "The red squared spacing is period times an index below b plus a red representative. The blue spacing is their prescribed rational multiple.",
+      "dependencies": "The statement uses coprimality, real floor and ceiling, closed intervals and integer period shifts. Coprimality supplies every integer residue class.",
+      "hypotheses": "The first interval is positive and below the period, both intervals are ordered, and the fraction is positive with coprime entries.",
+      "nonvacuity": "Period four, red singleton one, blue singleton one and fraction one give k zero and a point in each interval.",
+      "quantifiers": "The period, four interval endpoints and two natural fraction entries are universal under their bounds. The representative and shift are existential.",
+      "scope_and_credit": "Leung and Yip give the rational interval criterion in Lemma 2.6. No finite computational table is assumed.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b12595b35e2917838336d1c47e4305fb345e31ffcbe8654adaa4955698ea8827",
+  "repository": "lean4human/L4H-20261212-230306-CF9A-EuclideanRamseyRationalSpacings",
+  "reviewer_operation": "site-review-onBA3xTRXuh58iej8XxEzWPL7PaeW1pqrarOyheG7Y8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page 5 Lemma 2.6 and equations 13 and 14 require an integer in the combined closed interval, then give a sufficient weighted length. The Lean target contains both.",
+  "source_digest": "c27797791b9362b719ec83e87370556f795d48d4433cf227e33c4961cbeb4ba4",
+  "target_id": "proposition"
+}
