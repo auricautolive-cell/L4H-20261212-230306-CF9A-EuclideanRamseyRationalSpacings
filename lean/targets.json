@@ -24,6 +24,30 @@
           "value": "有理平方比的区间选择。"
         }
       },
+      "review": {
+        "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+        "correspondence": {
+          "conclusion": "A reduced positive fraction allows compatible spacings in the two periodic intervals exactly when the ceiling and floor bounds in equation thirteen enclose an integer. The weighted interval length bound suffices.",
+          "correspondence": "The frozen target is the closed declaration ramseyRationalSpacings.",
+          "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+          "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+          "reviewer": "site-review-onBA3xTRXuh58iej8XxEzWPL7PaeW1pqrarOyheG7Y8",
+          "scope": "Lemma 2.6, page 5",
+          "source_statement": "Lemma 2.6. Let $T>0$, and let $q=a/b>0$, where $a,b$ are coprime positive integers. Suppose that $[A,B]$ and $[c,d]$ are closed intervals, with $0<A\\leq B<T$. There exist $k\\in\\{0,\\ldots,b-1\\}$ and $r\\in[A,B]$ such that $R=Tk+r,\\qquad U=\\frac{a}{b}R,\\qquad U\\in[c,d]\\pmod{T}$ if and only if $\\left\\lceil\\frac{bc-aB}{T}\\right\\rceil\\leq\\left\\lfloor\\frac{bd-aA}{T}\\right\\rfloor.$ In particular, such $R,U$ exist whenever $a(B-A)+b(d-c)\\geq T.$"
+        },
+        "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+        "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+        "evidence": {
+          "audit_sha256": "2d682be64e40f2cab7e2a0b2445f376d2048774de2f9192eeae681e7f96268df",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b12595b35e2917838336d1c47e4305fb345e31ffcbe8654adaa4955698ea8827"
+        },
+        "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+        "preparer": "site-publication-edc883d89172d2317699afe93c5647cde376266c",
+        "reviewer": "site-review-onBA3xTRXuh58iej8XxEzWPL7PaeW1pqrarOyheG7Y8",
+        "source_sha256": "c27797791b9362b719ec83e87370556f795d48d4433cf227e33c4961cbeb4ba4",
+        "target_digest": "78881cf6859b938f8e58930dcb92cf04b28f09c5af848663db5e790130c30a2c"
+      },
       "source": {
         "authors": [
           "Hei Chun Leung",
@@ -35,7 +59,7 @@
         "revision": "edc883d89172d2317699afe93c5647cde376266c",
         "sha256": "c27797791b9362b719ec83e87370556f795d48d4433cf227e33c4961cbeb4ba4"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "78881cf6859b938f8e58930dcb92cf04b28f09c5af848663db5e790130c30a2c"
     }
   }
